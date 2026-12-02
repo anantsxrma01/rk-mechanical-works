@@ -1150,6 +1150,10 @@ textarea.apple-input {
   background-color: var(--bg-tertiary);
 }
 
+.mobile-menu-footer {
+  display: none;
+}
+
 /* ==========================================================================
    RESPONSIVE DESIGN (Flawless on Mobile, Tablet & Desktop)
    ========================================================================== */
