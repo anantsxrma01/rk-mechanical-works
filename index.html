@@ -10,7 +10,8 @@
   <meta property="og:type" content="website">
   <link rel="canonical" href="https://anantsxrma01.github.io/rk-mechanical-works/home.html">
   <link rel="stylesheet" href="assets/css/style.css">
-  <link rel="icon" type="image/svg+xml" href="assets/images/logo-mark.svg">
+  <link rel="icon" type="image/png" href="public/images/logo/favicon.png">
+  <link rel="apple-touch-icon" href="public/images/logo/favicon.png">
   <script>
     (function() {
       const saved = localStorage.getItem('rk_apple_theme') || 'dark';
@@ -24,6 +25,10 @@
   <header class="apple-global-nav">
     <div class="container">
       <a href="index.html" class="nav-brand-group" aria-label="RK Mechanical Works Pvt. Ltd. Home">
+        <span class="nav-logo-wrap" aria-hidden="true">
+          <img src="public/images/logo/rk-logo.webp" alt="" class="nav-logo-img nav-logo-royal">
+          <img src="public/images/logo/rk-logo-light.webp" alt="" class="nav-logo-img nav-logo-white">
+        </span>
         <div class="brand-text-block">
           <div class="brand-main-title">
             <span class="brand-rk">RK</span>
@@ -71,6 +76,43 @@
       </div>
     </div>
   </header>
+
+  <!-- ANIMATED BRAND INTRO SPLASH -->
+  <div class="rk-intro-splash" id="rkIntroSplash" role="dialog" aria-label="RK Mechanical Works Pvt. Ltd. Brand Introduction">
+    <div class="rk-intro-grid" aria-hidden="true"></div>
+    <div class="rk-intro-center">
+      <div class="rk-intro-emblem-stage">
+        <div class="rk-intro-glow" aria-hidden="true"></div>
+        <svg class="rk-intro-ring" viewBox="0 0 196 196" aria-hidden="true">
+          <defs>
+            <linearGradient id="rkOrbGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#35e8ff" />
+              <stop offset="55%" stop-color="#00a3e0" />
+              <stop offset="100%" stop-color="#02359b" />
+            </linearGradient>
+          </defs>
+          <circle class="rk-intro-ring-track" cx="98" cy="98" r="90"></circle>
+          <circle class="rk-intro-ring-arc" cx="98" cy="98" r="90"></circle>
+        </svg>
+        <div class="rk-intro-medallion">
+          <img src="public/images/logo/rk-logo.webp" alt="RK Mechanical Works Pvt. Ltd. Official Logo" class="rk-intro-logo-img">
+        </div>
+      </div>
+      <div class="rk-intro-title">RK Mechanical Works</div>
+      <div class="rk-intro-sub">Private Limited</div>
+      <div class="rk-intro-progress-wrap" aria-hidden="true">
+        <div class="rk-intro-progress-bar"></div>
+      </div>
+      <div class="rk-intro-tagline">Engineering · Boilers · Piping · PAN India</div>
+    </div>
+    <button type="button" class="rk-intro-skip" id="rkIntroSkip" aria-label="Skip intro animation">Skip Intro &rarr;</button>
+  </div>
+  <script>
+    (function() {
+      if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      document.body.classList.add('intro-active');
+    })();
+  </script>
 
   <!-- CINEMATIC APPLE HERO SECTION -->
   <section class="apple-hero">

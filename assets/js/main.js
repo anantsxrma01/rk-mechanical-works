@@ -221,4 +221,46 @@ document.addEventListener('DOMContentLoaded', () => {
   if (document.fonts) {
     document.fonts.ready.then(syncBrandLength);
   }
+
+  // 8. Brand Animated Intro Splash Screen (index.html)
+  const introSplash = document.getElementById('rkIntroSplash');
+  if (introSplash) {
+    const introSkipBtn = document.getElementById('rkIntroSkip');
+    let introDismissed = false;
+
+    const dismissIntro = () => {
+      if (introDismissed) return;
+      introDismissed = true;
+      introSplash.classList.add('is-leaving');
+      document.body.classList.remove('intro-active');
+      syncBrandLength();
+      setTimeout(() => {
+        introSplash.classList.add('is-done');
+      }, 650);
+    };
+
+    const reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const autoExitDelay = reducedMotion ? 350 : 2500;
+    const autoTimer = setTimeout(dismissIntro, autoExitDelay);
+
+    if (introSkipBtn) {
+      introSkipBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        clearTimeout(autoTimer);
+        dismissIntro();
+      });
+    }
+
+    introSplash.addEventListener('click', () => {
+      clearTimeout(autoTimer);
+      dismissIntro();
+    });
+
+    window.addEventListener('keydown', (e) => {
+      if ((e.key === 'Escape' || e.key === 'Enter' || e.key === ' ') && !introDismissed) {
+        clearTimeout(autoTimer);
+        dismissIntro();
+      }
+    });
+  }
 });
