@@ -87,47 +87,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // 3. Apple Modal / Sheet (Request Technical RFQ)
-  const rfqModal = document.getElementById('rfqModal');
-  const openModalBtns = document.querySelectorAll('[data-open-modal="rfqModal"]');
-  const closeModalBtns = document.querySelectorAll('.apple-modal-close, .apple-modal-overlay');
-
-  if (rfqModal) {
-    const showModal = () => {
-      rfqModal.classList.add('active');
-      document.body.style.overflow = 'hidden';
-    };
-
-    const hideModal = () => {
-      rfqModal.classList.remove('active');
-      document.body.style.overflow = '';
-    };
-
-    openModalBtns.forEach(btn => {
-      btn.addEventListener('click', (e) => {
-        e.preventDefault();
-        showModal();
-      });
-    });
-
-    document.querySelectorAll('.apple-modal-close').forEach(btn => {
-      btn.addEventListener('click', hideModal);
-    });
-
-    rfqModal.addEventListener('click', (e) => {
-      if (e.target === rfqModal) {
-        hideModal();
-      }
-    });
-
-    window.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape' && rfqModal.classList.contains('active')) {
-        hideModal();
-      }
-    });
-  }
-
-  // 4. Interactive Tabs
+  // 3. Interactive Tabs
   const tabBtns = document.querySelectorAll('.apple-tab-btn');
   const tabPanes = document.querySelectorAll('.apple-tab-pane');
 
@@ -148,25 +108,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // 5. RFQ Form Handling — no backend is configured, so do not claim submission success
-  const rfqForms = document.querySelectorAll('.apple-interactive-form, #modalRfqForm');
-  rfqForms.forEach(form => {
-    form.addEventListener('submit', (e) => {
-      e.preventDefault();
-      const feedback = form.querySelector('.form-feedback') || document.createElement('div');
-      feedback.className = 'form-feedback success';
-      feedback.style.marginTop = '1rem';
-      feedback.style.padding = '1rem';
-      feedback.style.borderRadius = '12px';
-      feedback.style.backgroundColor = 'rgba(0, 192, 240, 0.12)';
-      feedback.style.border = '1px solid rgba(0, 192, 240, 0.4)';
-      feedback.style.color = 'var(--text-primary)';
-      feedback.innerHTML = 'Please send this completed requirement to <a href="mailto:rkmechanicalworks07@gmail.com" style="color:var(--accent-cyan)">rkmechanicalworks07@gmail.com</a> or call <a href="tel:+919837776270" style="color:var(--accent-cyan)">+91 98377 76270</a>. Website form delivery is not connected yet.';
-      if (!form.querySelector('.form-feedback')) form.appendChild(feedback);
-    });
-  });
-
-  // 6. Big Counter Animation
+  // 4. Big Counter Animation
   const counterElements = document.querySelectorAll('.counter-val');
   let hasAnimated = false;
 

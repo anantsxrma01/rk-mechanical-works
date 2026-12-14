@@ -52,7 +52,7 @@
         <a href="quality-safety.html" class="apple-nav-link active">Quality & Safety</a>
         <a href="contact.html" class="apple-nav-link ">Contact</a>
         <div class="mobile-menu-footer">
-          <a href="#" class="btn-apple btn-apple-primary" data-open-modal="rfqModal" style="width: 100%; justify-content: center; text-align: center;">Request Technical Quote</a>
+          <a href="contact.html" class="btn-apple btn-apple-primary" style="width: 100%; justify-content: center; text-align: center;">Contact Us</a>
           <div class="mobile-contact-links">
             <a href="tel:+919837776270"><span>📞</span> Sonu Joshi (Founder): +91 98377 76270</a>
             <a href="tel:+917078608207"><span>📞</span> Dev Joshi (Co-Founder): +91 70786 08207</a>
@@ -67,7 +67,7 @@
           <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
         </button>
 
-        <a href="#" class="apple-btn-pill" data-open-modal="rfqModal">Request Quote</a>
+        <a href="contact.html" class="apple-btn-pill">Contact Us</a>
 
         <button class="apple-mobile-menu-btn" id="mobileMenuBtn" aria-label="Open navigation menu" aria-expanded="false">
           <svg class="menu-icon-open" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
@@ -249,7 +249,7 @@
           Discuss project-specific quality assurance plans or safety requirements directly with our technical management.
         </p>
         <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
-          <a href="contact.html" class="btn-apple btn-apple-primary">Request Technical RFQ</a>
+          <a href="contact.html" class="btn-apple btn-apple-primary">Contact Us</a>
           <a href="tel:+919837776270" class="btn-apple btn-apple-secondary">Call Sonu Joshi: +91 98377 76270</a>
         </div>
       </div>
@@ -280,7 +280,7 @@
             <li><a href="industries.html">Industries We Serve</a></li>
             <li><a href="approach.html">Our Execution Approach</a></li>
             <li><a href="quality-safety.html">Quality Assurance & HSE</a></li>
-            <li><a href="contact.html">Contact & Quotation</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
           </ul>
         </div>
 
@@ -321,72 +321,6 @@
       </div>
     </div>
   </footer>
-
-  <!-- APPLE SHEET / MODAL (Request Technical RFQ) -->
-  <div class="apple-modal-overlay" id="rfqModal" role="dialog" aria-modal="true" aria-labelledby="rfqModalTitle">
-    <div class="apple-modal-content">
-      <button class="apple-modal-close" aria-label="Close dialog">&times;</button>
-      <div style="margin-bottom: 1.5rem;">
-        <span class="eyebrow">Project Inquiry Desk</span>
-        <h3 id="rfqModalTitle" style="font-size: 1.6rem; font-weight: 700; letter-spacing: -0.025em; color: var(--text-primary);">Request Technical Quotation</h3>
-        <p style="font-size: 0.88rem; color: var(--text-secondary); margin-top: 0.25rem;">
-          Connect directly with company founders Sonu Joshi and Dev Joshi for project specifications and quotations.
-        </p>
-      </div>
-
-      <form class="apple-interactive-form" id="modalRfqForm">
-        <div class="form-grid-2">
-          <div class="form-field">
-            <label class="form-field-label">Full Name <span class="req">*</span></label>
-            <input type="text" name="name" class="apple-input" required placeholder="e.g. Alok Verma">
-          </div>
-          <div class="form-field">
-            <label class="form-field-label">Company Name <span class="req">*</span></label>
-            <input type="text" name="company" class="apple-input" required placeholder="e.g. Industrial Enterprises Ltd.">
-          </div>
-        </div>
-
-        <div class="form-grid-2">
-          <div class="form-field">
-            <label class="form-field-label">Official Email</label>
-            <input type="email" name="email" class="apple-input" placeholder="procurement@company.com">
-          </div>
-          <div class="form-field">
-            <label class="form-field-label">Contact / WhatsApp <span class="req">*</span></label>
-            <input type="tel" name="phone" class="apple-input" required placeholder="+91 98765 43210">
-          </div>
-        </div>
-
-        <div class="form-grid-2">
-          <div class="form-field">
-            <label class="form-field-label">Service Required <span class="req">*</span></label>
-            <select name="service" class="apple-input" required>
-              <option value="">Select Service Category</option>
-              <option value="boiler-works">Industrial Boiler Works</option>
-              <option value="structural-fabrication">Structural Steel Fabrication</option>
-              <option value="industrial-piping">Industrial Piping Solutions</option>
-              <option value="esp-works">Electrostatic Precipitator (ESP) Works</option>
-              <option value="boiler-parts">Boiler Pressure Parts Supply</option>
-              <option value="shutdown-maintenance">Plant Shutdown & Maintenance</option>
-            </select>
-          </div>
-          <div class="form-field">
-            <label class="form-field-label">Project Location</label>
-            <input type="text" name="location" class="apple-input" placeholder="City, State">
-          </div>
-        </div>
-
-        <div class="form-field">
-          <label class="form-field-label">Technical Scope & Requirements</label>
-          <textarea name="description" class="apple-input" placeholder="Outline equipment types, drawings, site location, timeline or specific requirements..."></textarea>
-        </div>
-
-        <button type="submit" class="btn-apple btn-apple-primary" style="width: 100%; padding: 0.85rem; font-size: 1rem;">
-          Prepare Technical Inquiry
-        </button>
-      </form>
-    </div>
-  </div>
 
   <script src="assets/js/main.js"></script>
 </body>
